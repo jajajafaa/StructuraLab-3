@@ -8,7 +8,7 @@ export const ArchitecturalHeroArtwork: React.FC = () => {
     >
       {/* Attached Architectural Skyscraper & Glowing Blueprint Wireframe Background */}
       <img
-        src="/assets/aistudio/image_43beb160.png"
+        src="/image_43beb160.png"
         alt=""
         className="absolute inset-0 w-full h-full object-cover object-center z-0 transition-all duration-500 dark:brightness-[0.42] dark:contrast-125 dark:saturate-110"
       />
